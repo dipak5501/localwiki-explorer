@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T15:18:02.515Z",
+  "updatedAt": "2026-11-29T18:24:08.290Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from popular projects like Rust-Anything and Obsidian Prism, the Local Wiki Explorer can offer a more robust and interactive platform for exploring local knowledge bases. These improvements will enhance user engagement and collaboration.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating features from public trend signals, the Local Wiki Explorer can become more interactive and user-friendly. This includes adding real-time collaboration tools, enhancing search functionality, and incorporating multimedia content.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14298
+      "score": 14332
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 11413
+      "score": 11469
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8843
+      "score": 8854
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 8402
+      "score": 8767
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7506
+      "score": 7571
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4831
+      "score": 4860
     }
   ]
 }

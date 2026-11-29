@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing Local Wiki Explorer with Public Trend Signals
+**Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating features from popular projects like Rust-Anything and Obsidian Prism, the Local Wiki Explorer can offer a more robust and interactive platform for exploring local knowledge bases. These improvements will enhance user engagement and collaboration.
+By integrating features from public trend signals, the Local Wiki Explorer can become more interactive and user-friendly. This includes adding real-time collaboration tools, enhancing search functionality, and incorporating multimedia content.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
