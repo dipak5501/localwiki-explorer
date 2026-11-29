@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T18:24:08.290Z",
+  "updatedAt": "2026-11-29T21:30:18.923Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from public trend signals, the Local Wiki Explorer can become more interactive and user-friendly. This includes adding real-time collaboration tools, enhancing search functionality, and incorporating multimedia content.",
+  "summary": "By integrating features from popular repositories, the Local Wiki Explorer can improve its user experience and functionality. This includes adding real-time collaboration tools, enhancing search capabilities, and implementing a more intuitive interface.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14332
+      "score": 14370
     },
     {
       "source": "github_search",
       "title": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "score": 11469
-    },
-    {
-      "source": "github_search",
-      "title": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "score": 8854
+      "score": 11528
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 8767
+      "score": 9127
+    },
+    {
+      "source": "github_search",
+      "title": "xcl-dev/xcl",
+      "url": "https://github.com/xcl-dev/xcl",
+      "score": 8866
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7571
+      "score": 7628
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4860
+      "score": 4880
     }
   ]
 }
