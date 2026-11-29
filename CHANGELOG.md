@@ -5219,3 +5219,21 @@ Signals:
 - xcl-dev/xcl
 - trustno1-coder/VIctory-NVIDIA
 - 4lwayz/portwatch-vi
+
+## 2026-11-29 — web-learn-2026-11-29T09
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can offer more relevant and trending local knowledge to users. This will increase engagement and user contribution by providing real-time insights into popular topics and interests within their community.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Marvisak/VIctory
+- erkamyaman/rust-anything
+- xcl-dev/xcl
+- trustno1-coder/VIctory-NVIDIA
+- 4lwayz/portwatch-vi
