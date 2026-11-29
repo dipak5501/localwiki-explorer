@@ -5255,3 +5255,21 @@ Signals:
 - xcl-dev/xcl
 - trustno1-coder/VIctory-NVIDIA
 - 4lwayz/portwatch-vi
+
+## 2026-11-29 — web-learn-2026-11-29T15
+
+Enhancing Local Wiki Explorer with Public Trend Signals
+
+By integrating features from popular projects like Rust-Anything and Obsidian Prism, the Local Wiki Explorer can offer a more robust and interactive platform for exploring local knowledge bases. These improvements will enhance user engagement and collaboration.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Marvisak/VIctory
+- erkamyaman/rust-anything
+- xcl-dev/xcl
+- trustno1-coder/VIctory-NVIDIA
+- 4lwayz/portwatch-vi

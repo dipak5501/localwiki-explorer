@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhancing Local Wiki Explorer with Public Trend Signals
 
-By incorporating public trend signals, the Local Wiki Explorer can improve user engagement and functionality. This includes integrating real-time collaboration features, enhancing search capabilities, and adding a community feedback system.
+By integrating features from popular projects like Rust-Anything and Obsidian Prism, the Local Wiki Explorer can offer a more robust and interactive platform for exploring local knowledge bases. These improvements will enhance user engagement and collaboration.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
