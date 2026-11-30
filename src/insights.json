@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T03:43:11.363Z",
+  "updatedAt": "2026-11-30T06:49:23.822Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By incorporating public trend signals, the Local Wiki Explorer can improve its user engagement and functionality. This will enable users to explore local knowledge bases more effectively while also contributing valuable content.",
+  "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
+  "summary": "By incorporating public trend signals, the Local Wiki Explorer can improve its user engagement and content contribution features. This will help in making the app more interactive and relevant to local communities.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14427
+      "score": 14461
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 9624
+      "score": 9805
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8882
+      "score": 8891
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7715
+      "score": 7753
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 4951
+      "score": 4980
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4772
+      "score": 4784
     }
   ]
 }
