@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-01T10:49:07.616Z",
-  "featureId": "web-learn-2026-12-01T10",
+  "at": "2026-12-01T13:55:43.034Z",
+  "featureId": "web-learn-2026-12-01T13",
   "slug": "local-wiki",
   "idea": {
-    "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-    "summary": "By integrating public trend signals, the Local Wiki Explorer can better reflect current interests and needs of users. This will improve user engagement and contribute to a more dynamic local knowledge base.",
+    "headline": "Enhance Local Wiki Explorer with Trend Signals",
+    "summary": "By incorporating public trend signals, the Local Wiki Explorer can improve user engagement and content contribution by integrating real-time data visualization tools and community feedback mechanisms.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "score": 14650
+      "score": 14660
     },
     {
       "source": "github_search",
       "title": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 11176
+      "score": 11273
     },
     {
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8947
+      "score": 8950
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 7989
+      "score": 8013
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5221
+      "score": 5244
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4902
+      "score": 4913
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4401
-    },
-    {
-      "source": "github_search",
-      "title": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "score": 4361
+      "score": 4439
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4353
+      "score": 4414
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4403
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 3954
+      "score": 4006
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 3424
+      "score": 3454
     },
     {
       "source": "github_search",
       "title": "fxceless/victory-fork",
       "url": "https://github.com/fxceless/victory-fork",
-      "score": 3393
+      "score": 3392
     }
   ]
 }
