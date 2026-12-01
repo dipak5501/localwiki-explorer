@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T20:09:56.823Z",
+  "updatedAt": "2026-12-01T23:16:37.012Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from public trend signals, the Local Wiki Explorer can improve user engagement and functionality. This includes real-time updates, community contribution tools, and enhanced search capabilities.",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can better reflect current community interests and improve user engagement. This will involve updating content based on trending topics and enhancing collaboration features to support local knowledge sharing.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8955
+      "score": 8958
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8055
+      "score": 8071
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5301
+      "score": 5313
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4929
+      "score": 4935
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4532
+      "score": 4576
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4499
+      "score": 4521
     }
   ]
 }
