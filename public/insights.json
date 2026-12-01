@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-01T17:03:12.664Z",
+  "updatedAt": "2026-12-01T20:09:56.823Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Trend Signals",
-  "summary": "Utilizing public trend signals, the Local Wiki Explorer can improve user engagement and functionality by integrating real-time data updates and interactive features. This will make the app more dynamic and relevant to local communities.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating features from public trend signals, the Local Wiki Explorer can improve user engagement and functionality. This includes real-time updates, community contribution tools, and enhanced search capabilities.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "Marvisak/VIctory",
-      "url": "https://github.com/Marvisak/VIctory",
-      "score": 14666
-    },
-    {
-      "source": "github_search",
-      "title": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "score": 11368
-    },
-    {
-      "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8956
+      "score": 8955
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8038
+      "score": 8055
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5273
+      "score": 5301
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4923
+      "score": 4929
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 4532
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 4499
     }
   ]
 }
