@@ -5705,3 +5705,21 @@ Signals:
 - EL4CTEO/fast-anything
 - QuixiAI/nvdriver
 - ProjectLeonida/mandy
+
+## 2026-12-02 — web-learn-2026-12-02T22
+
+Enhance Local Wiki Explorer with Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can improve user engagement and content quality. This will help in tracking real-time interests and contributions from users.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- ProjectLeonida/mandy
