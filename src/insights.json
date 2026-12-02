@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T11:42:54.848Z",
+  "updatedAt": "2026-12-02T14:49:17.518Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and timely information to users, enhancing their exploration experience. This will involve improving content freshness, user engagement, and community contribution.",
+  "headline": "Enhance Local Wiki Explorer with Trend Signals",
+  "summary": "By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and up-to-date local information to its users. This will improve user engagement and contribute to a richer knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8989
+      "score": 9001
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8120
+      "score": 8132
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5412
-    },
-    {
-      "source": "github_search",
-      "title": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4973
+      "score": 5446
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 4864
+      "score": 5146
+    },
+    {
+      "source": "github_search",
+      "title": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 4987
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 4831
+      "score": 4929
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-02T11:42:54.848Z",
-  "featureId": "web-learn-2026-12-02T11",
+  "at": "2026-12-02T14:49:17.518Z",
+  "featureId": "web-learn-2026-12-02T14",
   "slug": "local-wiki",
   "idea": {
-    "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-    "summary": "By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and timely information to users, enhancing their exploration experience. This will involve improving content freshness, user engagement, and community contribution.",
+    "headline": "Enhance Local Wiki Explorer with Trend Signals",
+    "summary": "By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and up-to-date local information to its users. This will improve user engagement and contribute to a richer knowledge base.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8989
+      "score": 9001
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8120
+      "score": 8132
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5412
-    },
-    {
-      "source": "github_search",
-      "title": "AFK-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4973
+      "score": 5446
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 4864
+      "score": 5146
+    },
+    {
+      "source": "github_search",
+      "title": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 4987
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 4831
+      "score": 4929
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4777
+      "score": 4828
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4697
+      "score": 4738
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4581
+      "score": 4598
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 3875
+      "score": 3928
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 3458
+      "score": 3508
     },
     {
       "source": "github_search",
       "title": "INK-Q/agy-fast",
       "url": "https://github.com/INK-Q/agy-fast",
-      "score": 3242
+      "score": 3268
     }
   ]
 }
