@@ -5651,3 +5651,21 @@ Signals:
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
 - nexu-io/opengame
+
+## 2026-12-02 — web-learn-2026-12-02T11
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and timely information to users, enhancing their exploration experience. This will involve improving content freshness, user engagement, and community contribution.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
+- QuixiAI/nvdriver
