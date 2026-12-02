@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating real-time data from public repositories, the Local Wiki Explorer can offer more relevant and up-to-date local knowledge. This improvement will attract more contributors and users by leveraging trending technologies.
+By integrating features from popular repositories like xcl-dev/xcl and EL4CTEO/fast-anything, the Local Wiki Explorer can improve its functionality and user engagement. These improvements will help in better managing local knowledge bases and enhancing user contributions.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

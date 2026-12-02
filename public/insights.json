@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T02:23:14.760Z",
+  "updatedAt": "2026-12-02T05:29:49.928Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating real-time data from public repositories, the Local Wiki Explorer can offer more relevant and up-to-date local knowledge. This improvement will attract more contributors and users by leveraging trending technologies.",
+  "summary": "By integrating features from popular repositories like xcl-dev/xcl and EL4CTEO/fast-anything, the Local Wiki Explorer can improve its functionality and user engagement. These improvements will help in better managing local knowledge bases and enhancing user contributions.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 8966
+      "score": 8974
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8084
+      "score": 8098
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5332
+      "score": 5341
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 4944
-    },
-    {
-      "source": "github_search",
-      "title": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 4600
+      "score": 4950
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 4587
+      "score": 4654
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 4627
     }
   ]
 }
