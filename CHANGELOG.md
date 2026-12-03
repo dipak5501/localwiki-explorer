@@ -5813,3 +5813,21 @@ Signals:
 - QuixiAI/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-03 — web-learn-2026-12-03T17
+
+Enhance Local Wiki Explorer with Trend Signals
+
+By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, enhancing their exploration experience. This improvement will make the app more dynamic and user-centric.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- alesha-pro/llm.asm
