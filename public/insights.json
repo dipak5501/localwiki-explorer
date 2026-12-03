@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T17:05:48.777Z",
+  "updatedAt": "2026-12-03T20:13:05.177Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Trend Signals",
-  "summary": "By integrating real-time data from public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, enhancing their exploration experience. This improvement will make the app more dynamic and user-centric.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users while improving their contribution experience. This will help in building a richer local knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "score": 9080
-    },
-    {
-      "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8296
+      "score": 8325
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 6148
+      "score": 6232
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5692
+      "score": 5729
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5458
+      "score": 5501
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 5409
+      "score": 5452
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5201
     }
   ]
 }
