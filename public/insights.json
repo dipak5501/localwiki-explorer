@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-03T04:37:06.462Z",
+  "updatedAt": "2026-12-03T07:43:59.830Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, improving their experience and engagement with local knowledge bases.",
+  "summary": "Utilize public trend signals to improve the Local Wiki Explorer by integrating real-time data updates, enhancing user engagement through interactive features, and improving content accuracy via AI-driven verification.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "xcl-dev/xcl",
       "url": "https://github.com/xcl-dev/xcl",
-      "score": 9062
+      "score": 9068
     },
     {
       "source": "github_search",
       "title": "4lwayz/portwatch-vi",
       "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8201
+      "score": 8227
     },
     {
       "source": "github_search",
       "title": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 5767
+      "score": 5861
     },
     {
       "source": "github_search",
       "title": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 5582
+      "score": 5614
     },
     {
       "source": "github_search",
       "title": "AFK-surf/xnulinux",
       "url": "https://github.com/AFK-surf/xnulinux",
-      "score": 5230
+      "score": 5283
     },
     {
       "source": "github_search",
       "title": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "score": 5229
+      "score": 5247
     }
   ]
 }
