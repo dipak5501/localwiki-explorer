@@ -5777,3 +5777,21 @@ Signals:
 - QuixiAI/nvdriver
 - EL4CTEO/fast-anything
 - AFK-surf/xnulinux
+
+## 2026-12-03 — web-learn-2026-12-03T10
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+Utilize public trend signals to improve the Local Wiki Explorer by integrating real-time data updates and user engagement features, enhancing its functionality for local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- xcl-dev/xcl
+- 4lwayz/portwatch-vi
+- QuixiAI/nvdriver
+- EL4CTEO/fast-anything
+- AFK-surf/xnulinux
