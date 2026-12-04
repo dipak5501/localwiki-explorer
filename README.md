@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Wiki Explorer with Modern AI and Security Features
+**Latest:** Enhance Local Wiki Explorer for Secure, Efficient, and User-Friendly Experience
 
-By integrating advanced AI models like Qwen4-35B-A3B and MiniMax-M4, and leveraging post-quantum security measures from Cloudflare, the Local Wiki Explorer can offer more secure and robust local knowledge bases for exploration and contribution.
+To improve the Local Wiki Explorer, focus on enhancing security measures, optimizing performance, and simplifying user interactions. These improvements will ensure a safer browsing experience and better engagement with local knowledge bases.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
