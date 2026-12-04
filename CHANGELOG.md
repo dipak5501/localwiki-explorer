@@ -5885,3 +5885,21 @@ Signals:
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
 - wrong-nebula/forma
+
+## 2026-12-04 — web-learn-2026-12-04T05
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from popular projects, the Local Wiki Explorer can improve user engagement and functionality. These improvements will make it easier for users to contribute and explore local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- 4lwayz/portwatch-vi
+- nvdriver/nvdriver
+- EL4CTEO/fast-anything
+- wrong-nebula/forma
+- alesha-pro/llm.asm
