@@ -5939,3 +5939,21 @@ Signals:
 - nvdriver/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-04 — web-learn-2026-12-04T14
+
+Enhance Local Wiki Explorer with Modern AI and Security Features
+
+By integrating advanced AI models like Qwen4-35B-A3B and MiniMax-M4, and leveraging post-quantum security measures from Cloudflare, the Local Wiki Explorer can offer more secure and robust local knowledge bases for exploration and contribution.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- Rex is now available to everyone
+- Cloudflare will be fully post-quantum in 2027
+- Qwen4-35B-A3B
+- How far behind are open-weight models?
+- I quit big tech to build with AI
