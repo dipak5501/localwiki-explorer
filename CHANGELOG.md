@@ -6101,3 +6101,21 @@ Signals:
 - alesha-pro/llm.asm
 - nexu-io/opengame
 - Reukix/Reloc
+
+## 2026-12-05 — web-learn-2026-12-05T18
+
+Enhance Local Wiki Explorer with Trend Signals
+
+Utilize public trend signals to improve the Local Wiki Explorer by integrating real-time data updates and user engagement features, thereby enhancing its functionality and user experience.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc
