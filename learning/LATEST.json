@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T18:57:59.979Z",
-  "featureId": "web-learn-2026-12-05T18",
+  "at": "2026-12-05T22:05:40.340Z",
+  "featureId": "web-learn-2026-12-05T22",
   "slug": "local-wiki",
   "idea": {
-    "headline": "Enhance Local Wiki Explorer with Trend Signals",
-    "summary": "Utilize public trend signals to improve the Local Wiki Explorer by integrating real-time data updates and user engagement features, thereby enhancing its functionality and user experience.",
+    "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+    "summary": "By integrating features from popular projects, the Local Wiki Explorer can improve user engagement and functionality. These improvements will make it easier for users to contribute and explore local knowledge bases.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 9357
+      "score": 9585
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6933
+      "score": 6991
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6023
+      "score": 6075
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5629
+      "score": 5632
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4906
+      "score": 4908
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4663
+      "score": 4679
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4460
+      "score": 4474
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 3636
+      "score": 3683
     },
     {
       "source": "github_search",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 2940
+      "score": 2949
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 2519
+      "score": 2532
     },
     {
       "source": "github_search",
       "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
       "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "score": 2282
+      "score": 2287
     },
     {
       "source": "github_search",
       "title": "os6/nospeaker",
       "url": "https://github.com/os6/nospeaker",
-      "score": 2230
+      "score": 2238
     }
   ]
 }
