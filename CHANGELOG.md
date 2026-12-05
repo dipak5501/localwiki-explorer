@@ -5993,3 +5993,21 @@ Signals:
 - nvdriver/nvdriver
 - EL4CTEO/fast-anything
 - alesha-pro/llm.asm
+
+## 2026-12-05 — web-learn-2026-12-05T00
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from popular open-source projects, the Local Wiki Explorer can improve its user engagement and functionality. These improvements will help in creating a more dynamic and interactive platform for local knowledge sharing.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
+- Reukix/Reloc

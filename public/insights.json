@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T21:08:23.172Z",
+  "updatedAt": "2026-12-05T00:15:01.760Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from the latest public trend signals, Local Wiki Explorer can improve user engagement and functionality. These improvements will help users contribute more effectively to local knowledge bases.",
+  "summary": "By integrating features from popular open-source projects, the Local Wiki Explorer can improve its user engagement and functionality. These improvements will help in creating a more dynamic and interactive platform for local knowledge sharing.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -11,39 +11,39 @@
   "signals": [
     {
       "source": "github_search",
-      "title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "score": 8442
-    },
-    {
-      "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 7512
+      "score": 7712
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6630
-    },
-    {
-      "source": "github_search",
-      "title": "EL4CTEO/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "score": 6430
+      "score": 6660
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5814
+      "score": 5833
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5447
+      "score": 5456
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 4843
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4558
     }
   ]
 }
