@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Wiki Explorer with Trend Signals
+**Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating features from popular projects like nvdriver/nvdriver and gary23w/f-ck_data_brokers, the Local Wiki Explorer can improve its data management and user engagement functionalities.
+Utilize public trend signals from repositories like 'nvdriver/nvdriver' for real-time data updates and '100x-engineer-skill' for advanced search functionality, to improve the Local Wiki Explorer's user experience and knowledge contribution capabilities.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
