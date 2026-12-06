@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T04:19:56.298Z",
+  "updatedAt": "2026-12-06T07:26:57.880Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from popular repositories, the Local Wiki Explorer can improve its user engagement and functionality. This will involve incorporating real-time data updates and interactive elements to make the app more dynamic and engaging for users.",
+  "headline": "Enhancing Local Wiki Explorer",
+  "summary": "By integrating trend signals, the Local Wiki Explorer can improve user engagement and content quality. This will involve implementing real-time collaboration tools and enhancing search functionality.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 10041
+      "score": 10279
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7099
+      "score": 7139
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6157
+      "score": 6195
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5671
+      "score": 5693
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4925
+      "score": 4937
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4714
+      "score": 4722
     }
   ]
 }
