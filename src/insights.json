@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T20:51:08.520Z",
+  "updatedAt": "2026-12-07T23:58:15.038Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can better cater to user interests and improve engagement. This will involve incorporating features that align with popular local events and knowledge bases.",
+  "summary": "By integrating features from popular projects like OpenGame and LarpCity, the Local Wiki Explorer can improve its content management and user engagement. These integrations will help in creating a more dynamic and interactive local knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 12564
+      "score": 12687
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 8938
+      "score": 9241
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7547
+      "score": 7571
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6555
+      "score": 6574
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6031
+      "score": 6040
     },
     {
       "source": "github_search",
-      "title": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "score": 5050
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5058
     }
   ]
 }
