@@ -6371,3 +6371,21 @@ Signals:
 - RCE Exploit in TeamViewer
 - FreeCAD 26.3 released, moving to three releases a year
 - No Internet, No Problem: LoRa for an Off-Grid Alpine Hut
+
+## 2026-12-07 — web-learn-2026-12-07T17
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from popular projects, the Local Wiki Explorer can improve user engagement and functionality. These improvements will help in managing local knowledge bases more effectively.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
