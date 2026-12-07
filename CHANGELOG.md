@@ -6299,3 +6299,21 @@ Signals:
 - alesha-pro/llm.asm
 - larpcity/larp
 - nexu-io/opengame
+
+## 2026-12-07 — web-learn-2026-12-07T05
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can provide more relevant and engaging content to users, improving their experience and encouraging contributions. This will involve updating the app's backend to incorporate real-time data from trending local events and topics.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/forma
+- nvdriver/nvdriver
+- larpcity/larp
+- alesha-pro/llm.asm
+- nexu-io/opengame
