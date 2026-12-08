@@ -6497,3 +6497,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T15
+
+Enhance Local Wiki Explorer with Trend Insights
+
+By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users while improving user engagement and community contribution. This will help in creating a richer local knowledge base.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
