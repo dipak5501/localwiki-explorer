@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-08T03:05:30.348Z",
+  "featureId": "web-learn-2026-12-08T03",
+  "slug": "local-wiki",
+  "idea": {
+    "headline": "Enhance Local Wiki Explorer with Trend Signals",
+    "summary": "By integrating features from projects like OpenGame and Nebula, the Local Wiki Explorer can improve its knowledge management capabilities and user engagement. This will make it a more robust platform for local communities to share and contribute information.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "score": 12882
+    },
+    {
+      "source": "github_search",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "score": 9561
+    },
+    {
+      "source": "github_search",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "score": 7591
+    },
+    {
+      "source": "github_search",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "score": 6591
+    },
+    {
+      "source": "github_search",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 6065
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 5150
+    },
+    {
+      "source": "github_search",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "score": 5065
+    },
+    {
+      "source": "github_search",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "score": 4963
+    },
+    {
+      "source": "github_search",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "score": 3885
+    },
+    {
+      "source": "github_search",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "score": 3018
+    },
+    {
+      "source": "github_search",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "score": 3012
+    },
+    {
+      "source": "github_search",
+      "title": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "score": 2631
+    }
+  ]
+}

@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing Local Wiki Explorer with Public Trend Signals
+**Latest:** Enhance Local Wiki Explorer with Trend Signals
 
-By integrating features from popular projects like OpenGame and LarpCity, the Local Wiki Explorer can improve its content management and user engagement. These integrations will help in creating a more dynamic and interactive local knowledge base.
+By integrating features from projects like OpenGame and Nebula, the Local Wiki Explorer can improve its knowledge management capabilities and user engagement. This will make it a more robust platform for local communities to share and contribute information.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

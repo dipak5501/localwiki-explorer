@@ -6425,3 +6425,21 @@ Signals:
 - nvdriver/nvdriver
 - alesha-pro/llm.asm
 - nexu-io/opengame
+
+## 2026-12-08 — web-learn-2026-12-08T03
+
+Enhance Local Wiki Explorer with Trend Signals
+
+By integrating features from projects like OpenGame and Nebula, the Local Wiki Explorer can improve its knowledge management capabilities and user engagement. This will make it a more robust platform for local communities to share and contribute information.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- alesha-pro/llm.asm
+- nexu-io/opengame
