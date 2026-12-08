@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T15:32:38.618Z",
+  "updatedAt": "2026-12-08T18:39:43.540Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Trend Insights",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users while improving user engagement and community contribution. This will help in creating a richer local knowledge base.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By incorporating public trend signals, the Local Wiki Explorer can improve user engagement and content accuracy. This will involve integrating real-time data sources and community contributions to provide a more dynamic and relevant local knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 13579
+      "score": 13712
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 11098
+      "score": 11512
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7684
+      "score": 7704
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 6692
+      "score": 6713
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 6220
+      "score": 6239
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 5567
+      "score": 5662
     }
   ]
 }
