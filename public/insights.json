@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T10:14:28.045Z",
+  "updatedAt": "2026-12-09T13:21:03.110Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By incorporating public trend signals, the Local Wiki Explorer can improve its user engagement and content relevance. This will help users find more accurate and timely information about their local areas.",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can improve its relevance and user engagement. This involves incorporating real-time data from local events and interests to provide a more dynamic and interactive experience for users.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 14576
+      "score": 14829
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 12988
+      "score": 13275
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7782
+      "score": 7796
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6184
+      "score": 6249
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 5091
+      "score": 5100
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 3838
+      "score": 4046
     }
   ]
 }
