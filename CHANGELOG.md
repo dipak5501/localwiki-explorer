@@ -6749,3 +6749,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T11
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from popular projects like larpcity/larp and HKUDS/Game-Anything, the Local Wiki Explorer can improve user engagement and content contribution. These integrations will provide a more interactive and dynamic experience for users.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
