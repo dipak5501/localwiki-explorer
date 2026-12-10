@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T20:25:35.856Z",
+  "updatedAt": "2026-12-10T23:32:47.014Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, improving their experience and engagement with local knowledge bases.",
+  "headline": "Enhance Local Wiki Explorer",
+  "summary": "By integrating real-time data from local events and community activities, the Local Wiki Explorer can offer more relevant content and user contributions. Improvements will also focus on enhancing search functionality to better support complex queries related to local knowledge bases.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17266
+      "score": 17422
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15498
+      "score": 15580
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7929
+      "score": 7942
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6909
+      "score": 6934
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5725
+      "score": 5769
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 4460
+      "score": 4728
     }
   ]
 }

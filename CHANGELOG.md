@@ -6821,3 +6821,21 @@ Signals:
 - nvdriver/nvdriver
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-10 — web-learn-2026-12-10T23
+
+Enhance Local Wiki Explorer
+
+By integrating real-time data from local events and community activities, the Local Wiki Explorer can offer more relevant content and user contributions. Improvements will also focus on enhancing search functionality to better support complex queries related to local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- nvdriver/nvdriver
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
