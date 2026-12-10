@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Wiki Explorer with Public Trend Signals
+**Latest:** Enhancing Local Wiki Explorer with Public Trend Signals
 
-By integrating features from popular projects like larpcity/larp and HKUDS/Game-Anything, the Local Wiki Explorer can improve user engagement and content contribution. These integrations will provide a more interactive and dynamic experience for users.
+By integrating public trend signals, the Local Wiki Explorer can better adapt to user interests and improve its content relevance. This will enhance user engagement and contribute more effectively to local knowledge bases.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
