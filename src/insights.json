@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T23:32:47.014Z",
+  "updatedAt": "2026-12-11T02:39:26.628Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer",
-  "summary": "By integrating real-time data from local events and community activities, the Local Wiki Explorer can offer more relevant content and user contributions. Improvements will also focus on enhancing search functionality to better support complex queries related to local knowledge bases.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, enhancing their exploration experience. This improvement will also encourage contributions by highlighting trending topics related to local knowledge bases.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17422
+      "score": 17552
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15580
-    },
-    {
-      "source": "github_search",
-      "title": "nvdriver/nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7942
+      "score": 15649
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6934
+      "score": 6961
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 5769
+      "score": 5856
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 4728
+      "score": 5116
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4211
     }
   ]
 }
