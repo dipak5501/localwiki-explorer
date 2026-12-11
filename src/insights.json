@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T12:00:24.436Z",
+  "updatedAt": "2026-12-11T15:07:26.908Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can provide more relevant and engaging content to users. This will improve user engagement and contribute to a richer local knowledge base.",
+  "headline": "Enhance Local Wiki Explorer with Trend Signals",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can improve user engagement and content quality. This will involve enhancing search functionality, adding collaborative features, and incorporating real-time updates.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 17986
+      "score": 18153
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 15858
-    },
-    {
-      "source": "github_search",
-      "title": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7037
+      "score": 15939
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 6596
+      "score": 7146
+    },
+    {
+      "source": "github_search",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "score": 7059
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 6062
+      "score": 6130
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4284
+      "score": 4307
     }
   ]
 }
