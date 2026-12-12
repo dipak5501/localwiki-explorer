@@ -6983,3 +6983,21 @@ Signals:
 - tiann/iDroid
 - mxhm11cr/WSM
 - HKUDS/Game-Anything
+
+## 2026-12-12 — web-learn-2026-12-12T03
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By incorporating public trend signals, the Local Wiki Explorer can improve its user engagement and content accuracy. This will enable users to explore local knowledge bases more effectively while contributing valuable information.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- mxhm11cr/WSM
+- HKUDS/Game-Anything
