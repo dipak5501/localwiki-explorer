@@ -7271,3 +7271,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - mxhm11cr/WSM
+
+## 2026-12-14 — web-learn-2026-12-14T05
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By incorporating public trend signals, the Local Wiki Explorer can better align its content and features with current user interests, improving engagement and contribution rates. This will involve integrating real-time data from popular repositories to enrich local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- larpcity/larp
+- tiann/iDroid
+- skuza-oss/vodka
+- mxhm11cr/WSM
