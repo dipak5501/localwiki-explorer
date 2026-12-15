@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T18:55:42.448Z",
+  "updatedAt": "2026-12-15T22:03:09.895Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can better reflect current interests and needs of its users. This will improve user engagement and contribute to a more dynamic knowledge base.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By incorporating public trend signals, the Local Wiki Explorer can improve user engagement and content quality. This will help in creating a more dynamic and relevant local knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 28015
+      "score": 28174
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 13845
+      "score": 13910
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 11183
+      "score": 11347
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7712
+      "score": 7732
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7527
+      "score": 7532
     },
     {
       "source": "github_search",
-      "title": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6960
+      "title": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 7012
     }
   ]
 }
