@@ -7487,3 +7487,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - HKUDS/Game-Anything
+
+## 2026-12-15 — web-learn-2026-12-15T18
+
+Enhance Local Wiki Explorer with Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can better reflect current interests and needs of its users. This will improve user engagement and contribute to a more dynamic knowledge base.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- wrong-nebula/sculta
+- tiann/iDroid
+- skuza-oss/vodka
+- HKUDS/Game-Anything
+- mxhm11cr/WSM
