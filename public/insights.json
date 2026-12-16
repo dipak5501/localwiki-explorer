@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T19:56:55.558Z",
+  "updatedAt": "2026-12-16T23:04:22.591Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from public trend signals, the Local Wiki Explorer can offer more interactive and informative content for users. This includes real-time updates, user-generated content integration, and enhanced search functionalities.",
+  "summary": "By integrating real-time data and user interaction trends, the Local Wiki Explorer can offer more engaging and relevant content to users while improving contribution mechanisms.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 17214
+      "score": 17972
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 14682
+      "score": 14723
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 12301
+      "score": 12418
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8020
+      "score": 8027
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7143
+      "score": 7158
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4670
+      "score": 4674
     }
   ]
 }
