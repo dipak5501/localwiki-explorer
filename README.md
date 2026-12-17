@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating features from freefall, iDroid, and vodka projects, the Local Wiki Explorer can improve user interaction and content management, making it more engaging and functional for local knowledge bases.
+By integrating features from trending repositories, the Local Wiki Explorer can improve user engagement and functionality. This includes implementing real-time updates, enhancing search capabilities, and adding collaborative editing tools.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

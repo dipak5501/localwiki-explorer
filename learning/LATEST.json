@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-17T17:49:09.364Z",
-  "featureId": "web-learn-2026-12-17T17",
+  "at": "2026-12-17T20:56:26.840Z",
+  "featureId": "web-learn-2026-12-17T20",
   "slug": "local-wiki",
   "idea": {
     "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-    "summary": "By integrating features from freefall, iDroid, and vodka projects, the Local Wiki Explorer can improve user interaction and content management, making it more engaging and functional for local knowledge bases.",
+    "summary": "By integrating features from trending repositories, the Local Wiki Explorer can improve user engagement and functionality. This includes implementing real-time updates, enhancing search capabilities, and adding collaborative editing tools.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,31 +16,31 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 24538
+      "score": 25209
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 15351
+      "score": 15418
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 13083
+      "score": 13192
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8196
+      "score": 8210
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7340
+      "score": 7367
     },
     {
       "source": "github_search",
@@ -52,37 +52,37 @@
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 4517
+      "score": 4657
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 4066
-    },
-    {
-      "source": "hackernews",
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "score": 3748
+      "score": 4067
     },
     {
       "source": "github_search",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 3718
+      "score": 3738
     },
     {
       "source": "github_search",
       "title": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
-      "score": 3617
+      "score": 3625
     },
     {
       "source": "github_search",
       "title": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "score": 3606
+      "score": 3609
+    },
+    {
+      "source": "github_search",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "score": 3464
     }
   ]
 }
