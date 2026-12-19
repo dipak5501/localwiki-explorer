@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T07:22:20.107Z",
+  "updatedAt": "2026-12-19T10:30:08.975Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and timely information to users, enhancing their exploration experience. This improvement will involve incorporating real-time data from various sources into the app's content and user interactions.",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can provide more relevant and engaging content to users. This will enhance user engagement and contribute to a richer local knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 31532
+      "score": 32029
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 16498
-    },
-    {
-      "source": "github_search",
-      "title": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "score": 14247
+      "score": 16609
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 12708
+      "score": 14668
+    },
+    {
+      "source": "github_search",
+      "title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "score": 14360
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8422
+      "score": 8450
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8003
+      "score": 8039
     }
   ]
 }
