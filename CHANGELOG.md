@@ -8099,3 +8099,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - saadkamal/opensky
+
+## 2026-12-20 — web-learn-2026-12-20T05
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating real-time data and user engagement insights from popular repositories, the Local Wiki Explorer can become a more dynamic and interactive platform for local knowledge sharing.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- 51bodila/all-uncensored-ai
+- saadkamal/opensky
