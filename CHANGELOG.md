@@ -8153,3 +8153,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - the-shop/mitnc
+
+## 2026-12-20 — web-learn-2026-12-20T14
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from popular repositories, the Local Wiki Explorer can improve user engagement and content contribution. These improvements will make it more interactive and useful for local communities.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- the-shop/mitnc
+- 51bodila/all-uncensored-ai
