@@ -8081,3 +8081,21 @@ Signals:
 - tiann/iDroid
 - skuza-oss/vodka
 - HKUDS/Game-Anything
+
+## 2026-12-20 — web-learn-2026-12-20T02
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can offer more relevant and up-to-date content to users, enhancing their exploration experience. This improvement will involve adding interactive features and real-time updates.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- 51bodila/all-uncensored-ai
+- saadkamal/opensky
