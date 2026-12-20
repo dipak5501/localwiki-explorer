@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T08:27:32.513Z",
+  "updatedAt": "2026-12-20T11:35:37.577Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from recent public trend signals, the Local Wiki Explorer can improve user engagement and content contribution. This includes implementing real-time collaboration tools, enhancing search functionality, and adding a community rating system.",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users while improving their contribution experience. This will help in building a stronger community around local knowledge bases.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 34624
+      "score": 34970
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 22442
+      "score": 23189
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 17285
+      "score": 17385
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 8180
+      "score": 8208
     },
     {
       "source": "github_search",
-      "title": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 6333
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 6704
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 6292
+      "score": 6586
     }
   ]
 }
