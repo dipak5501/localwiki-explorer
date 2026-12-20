@@ -8117,3 +8117,21 @@ Signals:
 - tiann/iDroid
 - 51bodila/all-uncensored-ai
 - saadkamal/opensky
+
+## 2026-12-20 — web-learn-2026-12-20T08
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from recent public trend signals, the Local Wiki Explorer can improve user engagement and content contribution. This includes implementing real-time collaboration tools, enhancing search functionality, and adding a community rating system.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- tiann/iDroid
+- 51bodila/all-uncensored-ai
+- saadkamal/opensky
