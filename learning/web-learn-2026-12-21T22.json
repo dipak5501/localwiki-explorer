@@ -1,0 +1,88 @@
+{
+  "at": "2026-12-21T22:02:58.803Z",
+  "featureId": "web-learn-2026-12-21T22",
+  "slug": "local-wiki",
+  "idea": {
+    "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+    "summary": "By integrating natural language processing capabilities from Rattle and collaborative filtering techniques from MITnc, the Local Wiki Explorer can improve user engagement and content quality. Additionally, implementing an uncensored AI interface will expand access to diverse information sources.",
+    "actions": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "signals": [
+    {
+      "source": "github_search",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 38406
+    },
+    {
+      "source": "github_search",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 29382
+    },
+    {
+      "source": "github_search",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 19291
+    },
+    {
+      "source": "github_search",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 18217
+    },
+    {
+      "source": "github_search",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 9398
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 8344
+    },
+    {
+      "source": "github_search",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 7077
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 7032
+    },
+    {
+      "source": "github_search",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "score": 6187
+    },
+    {
+      "source": "github_search",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 4948
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 4770
+    },
+    {
+      "source": "github_search",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "score": 4128
+    }
+  ]
+}

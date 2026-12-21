@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-Utilize public trend signals to improve the Local Wiki Explorer by integrating advanced AI capabilities for content analysis and user engagement, implementing real-time collaboration tools inspired by NoModem, and enhancing data privacy features based on opensky.
+By integrating natural language processing capabilities from Rattle and collaborative filtering techniques from MITnc, the Local Wiki Explorer can improve user engagement and content quality. Additionally, implementing an uncensored AI interface will expand access to diverse information sources.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
