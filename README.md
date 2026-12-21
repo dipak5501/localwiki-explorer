@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing Local Wiki Explorer with Public Trend Signals
+**Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users. This improvement will help in maintaining user interest and fostering a stronger community.
+By integrating public trend signals, the Local Wiki Explorer can offer more relevant and up-to-date information to users, improving their experience and engagement. This will involve incorporating real-time data and interactive features based on current trends.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
