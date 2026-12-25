@@ -8891,3 +8891,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - anomalyco/blood
+
+## 2026-12-25 — web-learn-2026-12-25T23
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can better engage users and provide more relevant content. This will improve user experience and encourage contributions to local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- anomalyco/blood
