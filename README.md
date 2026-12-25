@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users. This will enhance user engagement and contribute to a richer local knowledge base.
+By integrating features from the freefall project, incorporating natural language processing tools like rattle, and adopting modern UI/UX design principles from open-ui, Local Wiki Explorer can significantly improve user engagement and content contribution.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
