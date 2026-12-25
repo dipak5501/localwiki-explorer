@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating public trend signals such as Open-source AI backers organizing for a Washington fight and getting started with open models, the Local Wiki Explorer can improve its content curation and user engagement. Additionally, incorporating Shellvetica design elements will enhance the app's aesthetics.
+By integrating features from the selected public trend signals, Local Wiki Explorer can improve user engagement and functionality. These improvements will make it easier for users to contribute to local knowledge bases and explore content more effectively.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

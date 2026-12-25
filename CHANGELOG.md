@@ -8783,3 +8783,21 @@ Signals:
 - Dutch court orders Meta to halt sales of smart glasses in the Netherlands
 - Getting Started with Open Models
 - An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs
+
+## 2026-12-25 — web-learn-2026-12-25T04
+
+Enhance Local Wiki Explorer with Public Trend Signals
+
+By integrating features from the selected public trend signals, Local Wiki Explorer can improve user engagement and functionality. These improvements will make it easier for users to contribute to local knowledge bases and explore content more effectively.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- anomalyco/blood
