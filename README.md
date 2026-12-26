@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating features from open-source projects like freefall and rattle, the Local Wiki Explorer can improve user interaction and data exploration capabilities. Additionally, incorporating elements from mitnc and NoModem will streamline content management and enhance user experience.
+By incorporating features from trending projects like freefall and rattle, the Local Wiki Explorer can improve user interaction and data visualization. Integrating real-time collaboration tools will facilitate community contributions.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
