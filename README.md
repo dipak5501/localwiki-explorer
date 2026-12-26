@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating features from popular repositories such as freefall and rattle, the Local Wiki Explorer can improve user engagement and content contribution. Adding real-time collaboration tools inspired by mitnc will also enhance community interaction.
+By integrating features from popular projects like freefall and rattle, the Local Wiki Explorer can improve user interaction and data exploration. Additionally, incorporating elements from DeskDive will streamline the app’s usability.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
