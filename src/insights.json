@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T11:54:05.765Z",
+  "updatedAt": "2026-12-26T15:02:30.869Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating features from popular projects like freefall and rattle, the Local Wiki Explorer can improve user interaction and data exploration. Additionally, incorporating elements from DeskDive will streamline the app’s usability.",
+  "summary": "By integrating features from open-source projects like freefall and rattle, the Local Wiki Explorer can improve user interaction and data exploration capabilities. Additionally, incorporating elements from mitnc and NoModem will streamline content management and enhance user experience.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 44022
+      "score": 44152
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33389
+      "score": 33435
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 24936
+      "score": 25027
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11775
+      "score": 11798
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 8663
+      "score": 8722
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 7931
+      "score": 7974
     }
   ]
 }
