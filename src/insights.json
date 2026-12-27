@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T12:57:29.097Z",
+  "updatedAt": "2026-12-27T16:05:39.990Z",
   "app": "Local Wiki Explorer",
   "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
-  "summary": "The Local Wiki Explorer can be improved by integrating real-time data visualization tools and natural language processing features to better engage users and enhance the exploration of local knowledge bases.",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, improving their experience in exploring local knowledge bases.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 45007
+      "score": 45151
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33679
+      "score": 33721
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 25381
+      "score": 25430
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11997
+      "score": 12023
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 9042
+      "score": 9092
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 8149
+      "score": 8191
     }
   ]
 }

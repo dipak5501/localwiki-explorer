@@ -9125,3 +9125,21 @@ Signals:
 - the-shop/mitnc
 - jonathanmuller/NoModem
 - saadkamal/opensky
+
+## 2026-12-27 — web-learn-2026-12-27T16
+
+Enhancing Local Wiki Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, improving their experience in exploring local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- walidboulanouar/freefall
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- saadkamal/opensky
