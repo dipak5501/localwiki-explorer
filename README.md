@@ -33,7 +33,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance Local Wiki Explorer with Public Trend Signals
 
-By integrating features from popular projects like freefall and rattle, the Local Wiki Explorer can improve user interaction and data visualization. Additionally, incorporating elements from DeskDive will streamline local knowledge management.
+By integrating features from popular projects like freefall, rattle, and opensky, the Local Wiki Explorer can improve user interaction and content management. This will make it more engaging and useful for local knowledge bases.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
