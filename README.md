@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhancing Local Wiki Explorer with Public Trend Signals
+**Latest:** Enhance Local Wiki Explorer with Modern Trends
 
-By integrating features from popular repositories like freefall and rattle, Local Wiki Explorer can improve user interaction and data visualization. Additionally, incorporating smooth transitions and modern UI elements will enhance the overall user experience.
+Integrate real-time collaboration features and user-friendly interfaces to improve the Local Wiki Explorer, making it more engaging for contributors and users alike. Leverage AI-driven content suggestions to enhance user experience.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
