@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T07:45:50.857Z",
+  "updatedAt": "2026-12-28T10:54:05.218Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Modern Trends",
-  "summary": "Integrate real-time collaboration features and user-friendly interfaces to improve the Local Wiki Explorer, making it more engaging for contributors and users alike. Leverage AI-driven content suggestions to enhance user experience.",
+  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users. This will improve user engagement and contribute to a richer local knowledge base.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 45685
+      "score": 45831
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33921
+      "score": 33971
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 25641
+      "score": 25703
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12130
+      "score": 12153
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 9488
+      "score": 9788
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 8339
+      "score": 8388
     }
   ]
 }
