@@ -9377,3 +9377,21 @@ Signals:
 - jonathanmuller/NoModem
 - fursonek/smooth
 - yetone/alma
+
+## 2026-12-29 — web-learn-2026-12-29T11
+
+Enhancing Local Wiki Explorer with Public Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can improve user engagement and content quality through real-time data insights. This will enable users to explore local knowledge bases more effectively while contributing valuable information.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- anthropics/rattle
+- the-shop/mitnc
+- jonathanmuller/NoModem
+- fursonek/smooth
+- yetone/alma
