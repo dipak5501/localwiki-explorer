@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T16:14:38.007Z",
+  "updatedAt": "2026-12-30T19:22:30.225Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhancing Local Wiki Explorer with Trend Signals",
-  "summary": "By integrating features from popular web and UI projects, the Local Wiki Explorer can offer a more engaging and user-friendly experience for exploring local knowledge bases.",
+  "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating features from popular web development projects, the Local Wiki Explorer can improve user experience and functionality. This includes better UI/UX design, real-time collaboration tools, and enhanced search capabilities.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 34512
+      "score": 34539
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26276
+      "score": 26300
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 12951
+      "score": 13071
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 12411
+      "score": 12426
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8239
+      "score": 8259
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 7449
+      "score": 7556
     }
   ]
 }
