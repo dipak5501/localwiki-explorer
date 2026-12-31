@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T11:04:07.457Z",
+  "updatedAt": "2026-12-31T14:12:53.156Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals from repositories like 'smooth' and 'open-ui', the Local Wiki Explorer can offer a more intuitive interface and real-time content updates, enhancing user engagement and contribution rates.",
+  "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating public trend signals, the Local Wiki Explorer can improve user engagement and content quality. This will enable users to explore local knowledge bases more effectively while contributing valuable information.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26537
+      "score": 26573
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 13792
+      "score": 13937
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8398
+      "score": 8423
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 8041
+      "score": 8148
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 6806
+      "score": 6836
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 5716
+      "score": 5757
     }
   ]
 }
