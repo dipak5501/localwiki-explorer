@@ -9611,3 +9611,21 @@ Signals:
 - yetone/alma
 - anomalyco/bloodshot
 - 21ar/open-ui
+
+## 2026-12-31 — web-learn-2026-12-31T04
+
+Enhance Local Wiki Explorer with Trend Signals
+
+By integrating public trend signals, the Local Wiki Explorer can offer more engaging and relevant content to users, improving their experience in exploring local knowledge bases.
+
+Suggested actions:
+- [object Object]
+- [object Object]
+- [object Object]
+
+Signals:
+- the-shop/mitnc
+- fursonek/smooth
+- yetone/alma
+- anomalyco/bloodshot
+- 21ar/open-ui
