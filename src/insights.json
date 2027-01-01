@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T02:45:55.715Z",
+  "updatedAt": "2027-01-01T05:54:22.855Z",
   "app": "Local Wiki Explorer",
-  "headline": "Enhance Local Wiki Explorer with Public Trend Signals",
-  "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, improving their experience and encouraging contributions. This will involve updating the app's backend to support real-time data updates and enhancing its frontend to display trending topics.",
+  "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
+  "summary": "By integrating public trend signals, Local Wiki Explorer can improve its user engagement and content quality. This involves leveraging AI models for better search relevance, ensuring open-source contributions are encouraged, and providing a decentralized archival system for historical data.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -10,40 +10,40 @@
   ],
   "signals": [
     {
-      "source": "github_search",
-      "title": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 26678
+      "source": "hackernews",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 861
     },
     {
-      "source": "github_search",
-      "title": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "score": 14280
+      "source": "hackernews",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 790
     },
     {
-      "source": "github_search",
-      "title": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "score": 8524
+      "source": "hackernews",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 737
     },
     {
-      "source": "github_search",
-      "title": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "score": 8484
+      "source": "hackernews",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "score": 435
     },
     {
-      "source": "github_search",
-      "title": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "score": 6932
+      "source": "hackernews",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 167
     },
     {
-      "source": "github_search",
-      "title": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 5947
+      "source": "hackernews",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 134
     }
   ]
 }
