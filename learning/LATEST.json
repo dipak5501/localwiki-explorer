@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-01T09:02:18.804Z",
-  "featureId": "web-learn-2027-01-01T09",
+  "at": "2027-01-01T12:10:00.452Z",
+  "featureId": "web-learn-2027-01-01T12",
   "slug": "local-wiki",
   "idea": {
-    "headline": "Enhancing Local Wiki Explorer with Trend Signals",
-    "summary": "By integrating features from popular web development projects, the Local Wiki Explorer can improve user experience and functionality. This includes better UI/UX design, smoother data handling, and enhanced community engagement tools.",
+    "headline": "Enhancing Local Wiki Explorer with Public Trend Signals",
+    "summary": "By integrating public trend signals, the Local Wiki Explorer can offer more relevant and engaging content to users, enhancing their exploration of local knowledge bases.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 26715
+      "score": 26738
     },
     {
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 14442
+      "score": 14570
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 8629
+      "score": 8724
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8525
+      "score": 8545
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 6968
+      "score": 6996
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 6027
+      "score": 6083
     },
     {
       "source": "github_search",
       "title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "score": 4693
+      "score": 4831
     },
     {
       "source": "github_search",
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "score": 4689
+      "score": 4822
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "score": 4383
+      "score": 4606
     },
     {
       "source": "github_search",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "score": 3577
-    },
-    {
-      "source": "github_search",
-      "title": "PycKamil/skyfall",
-      "url": "https://github.com/PycKamil/skyfall",
-      "score": 3446
+      "score": 3600
     },
     {
       "source": "github_search",
       "title": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "score": 3443
+      "score": 3484
+    },
+    {
+      "source": "github_search",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 3451
     }
   ]
 }
