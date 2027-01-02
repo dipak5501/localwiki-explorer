@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Wiki Explorer with Modern UI and User Interaction Improvements
+**Latest:** Enhance Local Wiki Explorer with Modern UI and User Engagement Features
 
-To keep the Local Wiki Explorer relevant, it should adopt modern design principles and user interaction patterns seen in trending projects. This will improve usability and engagement.
+By integrating modern UI frameworks and user engagement tools, the Local Wiki Explorer can offer a more intuitive interface and increased user interaction, ultimately enhancing the local knowledge sharing experience.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
