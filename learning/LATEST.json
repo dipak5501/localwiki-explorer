@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-02T07:00:11.738Z",
-  "featureId": "web-learn-2027-01-02T06",
+  "at": "2027-01-02T10:08:32.147Z",
+  "featureId": "web-learn-2027-01-02T10",
   "slug": "local-wiki",
   "idea": {
-    "headline": "Enhance Local Wiki Explorer with Modern Web Technologies",
-    "summary": "Integrate smooth animations and interactive elements from fursonek/smooth to enhance user experience, utilize yetone/alma for better data visualization, and apply context-dot-dev/blood-browser’s techniques for improved navigation.",
+    "headline": "Enhance Local Wiki Explorer with Modern Trends",
+    "summary": "Integrate modern web development trends into the Local Wiki Explorer to improve user experience and functionality, ensuring it remains relevant in today's tech landscape.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "score": 15784
+      "score": 15977
     },
     {
       "source": "github_search",
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "score": 9289
+      "score": 9358
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 8643
+      "score": 8666
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 7137
+      "score": 7153
     },
     {
       "source": "github_search",
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 6452
+      "score": 6490
     },
     {
       "source": "github_search",
       "title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "score": 5669
+      "score": 5799
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "score": 5522
+      "score": 5702
     },
     {
       "source": "github_search",
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "score": 5471
+      "score": 5613
     },
     {
       "source": "github_search",
       "title": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "score": 3703
+      "score": 3750
     },
     {
       "source": "github_search",
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "score": 3656
+      "score": 3667
     },
     {
       "source": "github_search",
       "title": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "score": 3163
+      "score": 3166
     },
     {
       "source": "github_search",
       "title": "mino-minomushi/NatuPy",
       "url": "https://github.com/mino-minomushi/NatuPy",
-      "score": 2717
+      "score": 2817
     }
   ]
 }
