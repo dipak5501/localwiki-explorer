@@ -31,9 +31,9 @@ See RESEARCH.md (representative public scan).
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Local Wiki Explorer with Modern UI/UX
+**Latest:** Enhance Local Wiki Explorer with Modern Web Technologies
 
-Integrate smooth scrolling and dynamic content loading to improve user experience, and adopt responsive design principles for better accessibility on various devices.
+Integrate smooth animations and interactive elements from fursonek/smooth to enhance user experience, utilize yetone/alma for better data visualization, and apply context-dot-dev/blood-browser’s techniques for improved navigation.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
